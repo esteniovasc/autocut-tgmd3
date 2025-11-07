@@ -1,0 +1,22 @@
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de configuração de IDEs (ex: VSCode)
+.vscode/
+
+# Arquivos de sistema (Windows, Mac)
+.DS_Store
+Thumbs.db
+
+# Ignora todo o conteúdo dentro da pasta /resultados/
+resultados/*
+
+# NÃO ignora o arquivo .gitkeep (isso força a pasta a existir no repo)
+!resultados/.gitkeep
+
+# Ignora todo o conteúdo dentro da pasta /coletas/
+coletas/*
+
+# NÃO ignora o arquivo .gitkeep (isso força a pasta a existir no repo)
+!coletas/.gitkeep

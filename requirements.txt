@@ -1,0 +1,11 @@
+# Dependências principais para processamento de vídeo e pose
+opencv-python
+mediapipe
+
+# Bibliotecas para análise de dados (sinais) e matemática
+numpy
+pandas
+scipy
+
+# Biblioteca para plotar gráficos (usada na flag --plot)
+matplotlib
